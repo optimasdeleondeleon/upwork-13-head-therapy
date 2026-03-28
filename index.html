@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Serenity Head Spa — Boston's premier head therapy and scalp treatment salon. Experience ancient scalp therapy in a modern sanctuary." />
+
+  <title>Serenity Head Spa | Head Therapy &amp; Scalp Treatments — Boston</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVIGATION
+       ================================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+
+      <!-- Logo -->
+      <a href="#home" class="nav__logo" aria-label="Serenity Head Spa — home">
+        Serenity <span>Head Spa</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav__links" role="list">
+        <li><a href="#services"     class="nav__link">Services</a></li>
+        <li><a href="#about"        class="nav__link">About</a></li>
+        <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+        <li><a href="#faq"          class="nav__link">FAQ</a></li>
+        <li><a href="#book"         class="nav__link">Book</a></li>
+      </ul>
+
+      <!-- Desktop CTA -->
+      <a href="#book" class="btn btn-primary nav__cta">Book Now</a>
+
+      <!-- Hamburger -->
+      <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav overlay -->
+    <div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <a href="#services"     class="nav__link">Services</a>
+      <a href="#about"        class="nav__link">About</a>
+      <a href="#testimonials" class="nav__link">Testimonials</a>
+      <a href="#faq"          class="nav__link">FAQ</a>
+      <a href="#book"         class="nav__link">Book</a>
+      <a href="#book"         class="btn btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+
+  <!-- ================================================================
+       HERO
+       ================================================================ -->
+  <section class="hero" id="home" aria-label="Hero">
+
+    <!-- Background elements -->
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__image-placeholder">
+        <span class="placeholder-caption">[Photo: tranquil spa setting, woman receiving head massage, soft candlelight]</span>
+      </div>
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+      <div class="hero__blob hero__blob--3"></div>
+    </div>
+
+    <!-- Decorative ring -->
+    <div class="hero__ring" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="hero__content">
+      <div class="hero__inner">
+
+        <span class="hero__eyebrow">Head Therapy &amp; Scalp Treatments</span>
+
+        <h1>
+          <span class="line-break">Restore Your Mind.</span>
+          Rejuvenate Your Scalp.
+        </h1>
+
+        <p class="hero__sub">
+          Experience the ancient art of scalp therapy in a modern sanctuary.
+          Your journey to wellness begins here.
+        </p>
+
+        <div class="hero__ctas">
+          <a href="#book"     class="btn btn-primary">Book Your Session</a>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-label="Scroll to services">
+      <span>Scroll</span>
+      <div class="hero__scroll-arrow" aria-hidden="true"></div>
+    </div>
+
+  </section>
+
+
+  <!-- ================================================================
+       SERVICES
+       ================================================================ -->
+  <section class="services" id="services">
+    <div class="container">
+
+      <header class="services__header">
+        <span class="section-label reveal">Our Treatments</span>
+        <h2 class="reveal reveal--delay-1">Tailored Therapies for Deep Restoration</h2>
+        <hr class="divider" aria-hidden="true" />
+      </header>
+
+      <div class="services__grid">
+
+        <!-- Card 1 -->
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">&#9787;</div>
+          <div class="service-card__meta">
+            <span class="service-card__name">Signature Scalp Massage</span>
+            <span class="service-card__duration">60 min</span>
+          </div>
+          <p class="service-card__price">$85</p>
+          <p class="service-card__desc">
+            Our most popular treatment. A deeply relaxing full scalp massage using warm aromatherapy oils,
+            targeting tension points and stimulating circulation for enhanced hair health and stress relief.
+          </p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card reveal reveal--delay-1">
+          <div class="service-card__icon" aria-hidden="true">&#9670;</div>
+          <div class="service-card__meta">
+            <span class="service-card__name">Deep Conditioning Treatment</span>
+            <span class="service-card__duration">75 min</span>
+          </div>
+          <p class="service-card__price">$120</p>
+          <p class="service-card__desc">
+            A nourishing protocol combining scalp exfoliation, premium botanical oils, and a warming treatment
+            cap. Addresses dryness, flakiness, and hair damage at the root level.
+          </p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card reveal reveal--delay-2">
+          <div class="service-card__icon" aria-hidden="true">&#10047;</div>
+          <div class="service-card__meta">
+            <span class="service-card__name">Stress Relief Ritual</span>
+            <span class="service-card__duration">90 min</span>
+          </div>
+          <p class="service-card__price">$150</p>
+          <p class="service-card__desc">
+            Our signature full experience: scalp massage, neck and shoulder release, aromatherapy steam, and
+            a personalized take-home scalp serum. The ultimate reset.
+          </p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="service-card reveal reveal--delay-3">
+          <div class="service-card__icon" aria-hidden="true">&#9906;</div>
+          <div class="service-card__meta">
+            <span class="service-card__name">Scalp Analysis + Treatment</span>
+            <span class="service-card__duration">60 min</span>
+          </div>
+          <p class="service-card__price">$95</p>
+          <p class="service-card__desc">
+            Begin with a professional scalp health assessment using advanced analysis. Receive a customized
+            treatment plan and targeted therapy session based on your unique scalp needs.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       ABOUT
+       ================================================================ -->
+  <section class="about" id="about">
+    <div class="about__inner">
+
+      <!-- Image column -->
+      <div class="about__image-wrap reveal">
+        <div class="about__image-placeholder img-placeholder">
+          <span class="placeholder-caption">
+            [Photo: Mei-Ling Zhang,<br>certified scalp therapist,<br>in treatment room]
+          </span>
+        </div>
+      </div>
+
+      <!-- Text column -->
+      <div class="about__text reveal reveal--delay-2">
+        <span class="section-label">Our Philosophy</span>
+        <h2>Where Ancient Wisdom Meets<br>Modern Wellness</h2>
+        <hr class="divider divider--left" aria-hidden="true" />
+
+        <blockquote class="about__pullquote">
+          "The scalp is the foundation of your hair and a gateway to your nervous system.
+          Caring for it is caring for your whole self."
+        </blockquote>
+
+        <div class="about__body">
+          <p>
+            Serenity Head Spa was founded by Mei-Ling Zhang, a certified trichologist with 12 years of experience
+            trained in traditional Chinese scalp therapy and modern dermatology. Her approach fuses
+            centuries-old Eastern healing traditions with the precision of evidence-based treatment.
+          </p>
+          <p>
+            Every detail of our sanctuary — from the ambient lighting to the hand-blended botanical oils —
+            has been thoughtfully curated to support deep relaxation and genuine scalp transformation.
+            This is not a quick service; it is a ritual.
+          </p>
+        </div>
+
+        <div class="about__credentials">
+          <h4>Credentials</h4>
+          <ul>
+            <li>Certified Trichologist (ITT)</li>
+            <li>Advanced Scalp Analysis</li>
+            <li>Aromatherapy Certification</li>
+          </ul>
+        </div>
+
+        <a href="#book" class="about__link">Meet Mei-Ling &rarr;</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       HOW IT WORKS
+       ================================================================ -->
+  <section class="process" id="process">
+    <div class="container">
+
+      <header class="process__header">
+        <span class="section-label reveal">Your Journey</span>
+        <h2 class="reveal reveal--delay-1">Simple Steps to Total Scalp Serenity</h2>
+        <hr class="divider" aria-hidden="true" />
+      </header>
+
+      <ol class="process__steps" role="list">
+
+        <!-- Step 01 -->
+        <li class="process__step reveal">
+          <span class="process__number" aria-hidden="true">01</span>
+          <h3 class="process__step-title">Book Your Session</h3>
+          <p>
+            Choose your treatment and book online or by phone. We'll send a pre-appointment
+            questionnaire to understand your scalp concerns and preferences.
+          </p>
+        </li>
+
+        <!-- Step 02 -->
+        <li class="process__step reveal reveal--delay-2">
+          <span class="process__number" aria-hidden="true">02</span>
+          <h3 class="process__step-title">Personal Consultation</h3>
+          <p>
+            Every visit begins with a 10-minute scalp analysis and consultation to customize your
+            treatment and ensure the best possible results.
+          </p>
+        </li>
+
+        <!-- Step 03 -->
+        <li class="process__step reveal reveal--delay-4">
+          <span class="process__number" aria-hidden="true">03</span>
+          <h3 class="process__step-title">Your Treatment</h3>
+          <p>
+            Relax in our private treatment room as your therapist performs your personalized session.
+            Leave feeling renewed, balanced, and deeply restored.
+          </p>
+        </li>
+
+      </ol>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       TESTIMONIALS
+       ================================================================ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+
+      <header class="testimonials__header">
+        <span class="section-label reveal">Client Stories</span>
+        <h2 class="reveal reveal--delay-1">What Our Guests Experience</h2>
+        <hr class="divider" aria-hidden="true" />
+      </header>
+
+      <div class="testimonials__grid">
+
+        <!-- Testimonial 1 -->
+        <article class="testimonial-card reveal">
+          <span class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</span>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">
+            I came in with chronic scalp tension and stress-related hair loss. After 4 sessions with
+            Mei-Ling, my scalp health has completely transformed. The Stress Relief Ritual is now
+            a monthly non-negotiable for me.
+          </p>
+          <p class="testimonial-card__author">Jennifer M.</p>
+        </article>
+
+        <!-- Testimonial 2 -->
+        <article class="testimonial-card reveal reveal--delay-2">
+          <span class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</span>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">
+            As a skeptic, I wasn't sure what to expect. The Scalp Analysis session opened my eyes to
+            issues I didn't know I had. The treatment was incredibly relaxing and I've noticed real
+            improvement in hair thickness over the past 2 months.
+          </p>
+          <p class="testimonial-card__author">David K.</p>
+        </article>
+
+        <!-- Testimonial 3 -->
+        <article class="testimonial-card reveal reveal--delay-4">
+          <span class="testimonial-card__quote-mark" aria-hidden="true">&ldquo;</span>
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__text">
+            This is the most peaceful hour of my week. The atmosphere, the oils, the technique —
+            everything is perfection. I've recommended Serenity to everyone I know dealing with
+            stress or hair concerns.
+          </p>
+          <p class="testimonial-card__author">Sarah T.</p>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       FAQ
+       ================================================================ -->
+  <section class="faq" id="faq">
+    <div class="container">
+
+      <header class="faq__header">
+        <span class="section-label reveal">Questions</span>
+        <h2 class="reveal reveal--delay-1">Everything You Need to Know</h2>
+        <hr class="divider" aria-hidden="true" />
+      </header>
+
+      <ul class="faq__list reveal" role="list">
+
+        <!-- FAQ 1 -->
+        <li class="faq-item">
+          <button class="faq-item__trigger" type="button" aria-expanded="false">
+            <span class="faq-item__question">What should I expect during my first visit?</span>
+            <span class="faq-item__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-item__body" role="region">
+            <p class="faq-item__answer">
+              Your first visit begins with a complimentary 10-minute scalp consultation and analysis.
+              We'll discuss your scalp health history, concerns, and lifestyle. You'll then be taken to our
+              private treatment room where your session will be fully customized to your needs. Please arrive
+              with clean, dry hair and no styling products.
+            </p>
+          </div>
+        </li>
+
+        <!-- FAQ 2 -->
+        <li class="faq-item">
+          <button class="faq-item__trigger" type="button" aria-expanded="false">
+            <span class="faq-item__question">How often should I book treatments?</span>
+            <span class="faq-item__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-item__body" role="region">
+            <p class="faq-item__answer">
+              For best results, we recommend starting with 4 weekly sessions to address any acute concerns,
+              then transitioning to monthly maintenance. Your therapist will recommend a personalized schedule
+              during your consultation.
+            </p>
+          </div>
+        </li>
+
+        <!-- FAQ 3 -->
+        <li class="faq-item">
+          <button class="faq-item__trigger" type="button" aria-expanded="false">
+            <span class="faq-item__question">Are there any contraindications?</span>
+            <span class="faq-item__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-item__body" role="region">
+            <p class="faq-item__answer">
+              Scalp treatments are not recommended if you have open scalp wounds, active psoriasis flare-ups,
+              severe eczema, or recent scalp surgery. Please inform us of any medical conditions, medications,
+              or allergies when booking. Pregnant clients should consult their physician first.
+            </p>
+          </div>
+        </li>
+
+        <!-- FAQ 4 -->
+        <li class="faq-item">
+          <button class="faq-item__trigger" type="button" aria-expanded="false">
+            <span class="faq-item__question">What products do you use?</span>
+            <span class="faq-item__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-item__body" role="region">
+            <p class="faq-item__answer">
+              We use exclusively professional-grade, botanical-based formulations free of sulfates, parabens,
+              and synthetic fragrances. Products include our proprietary Serenity Scalp Oil blend, Kérastase
+              premium treatments, and selected certified organic aromatherapy oils.
+            </p>
+          </div>
+        </li>
+
+        <!-- FAQ 5 -->
+        <li class="faq-item">
+          <button class="faq-item__trigger" type="button" aria-expanded="false">
+            <span class="faq-item__question">Do you offer gift certificates?</span>
+            <span class="faq-item__icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-item__body" role="region">
+            <p class="faq-item__answer">
+              Yes! Serenity gift certificates are available in any amount and make a thoughtful gift for
+              birthdays, holidays, or anyone dealing with stress or hair concerns. Purchase in-spa or
+              contact us to arrange delivery.
+            </p>
+          </div>
+        </li>
+
+      </ul>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       BOOKING CTA
+       ================================================================ -->
+  <section class="booking-cta" id="book" aria-label="Book an appointment">
+
+    <!-- Decorative ring element -->
+    <div class="cta-ring" aria-hidden="true"></div>
+
+    <div class="booking-cta__inner">
+      <span class="section-label" style="color: rgba(255,255,255,0.55);">Reserve Your Visit</span>
+      <h2 class="reveal">Ready to Experience<br>Pure Relaxation?</h2>
+      <p class="booking-cta__sub reveal reveal--delay-1">
+        Book your session today and take the first step toward complete scalp and mental renewal.
+      </p>
+      <div class="booking-cta__actions reveal reveal--delay-2">
+        <a href="tel:+16175550247" class="btn btn-white">Book Your Appointment</a>
+        <p class="booking-cta__phone">
+          Or call us: <a href="tel:+16175550247">(617) 555-0247</a>
+        </p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">Serenity Head Spa</a>
+          <p class="footer__tagline">
+            Your sanctuary for scalp health<br>and deep relaxation.
+          </p>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Hours</h3>
+          <ul class="footer__hours-list" role="list">
+            <li class="footer__hours-item">
+              <span class="footer__hours-day">Tue – Fri</span>
+              <span class="footer__hours-time">10am – 7pm</span>
+            </li>
+            <li class="footer__hours-item">
+              <span class="footer__hours-day">Saturday</span>
+              <span class="footer__hours-time">10am – 7pm</span>
+            </li>
+            <li class="footer__hours-item">
+              <span class="footer__hours-day">Sunday</span>
+              <span class="footer__hours-time">11am – 5pm</span>
+            </li>
+            <li class="footer__hours-item">
+              <span class="footer__hours-day">Monday</span>
+              <span class="footer__hours-time">Closed</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Location & Contact -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Visit Us</h3>
+          <address class="footer__address" style="font-style: normal;">
+            312 Newbury St<br>
+            Boston, MA 02115
+          </address>
+          <div class="footer__contact-item">
+            <a href="tel:+16175550247">(617) 555-0247</a>
+            <a href="mailto:hello@serenityheadspa.com">hello@serenityheadspa.com</a>
+          </div>
+        </div>
+
+        <!-- Social -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Follow Along</h3>
+          <div class="footer__social">
+            <a href="https://instagram.com/SerenityHeadSpa" target="_blank" rel="noopener noreferrer" aria-label="Serenity Head Spa on Instagram">
+              <span class="footer__social-icon" aria-hidden="true">&#9670;</span>
+              @SerenityHeadSpa
+            </a>
+          </div>
+          <div style="margin-top: 2rem;">
+            <a href="#book" class="btn btn-outline--white btn" style="font-size: 0.72rem; padding: 0.7rem 1.6rem; border: 1.5px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.6); background: transparent; display: inline-flex; letter-spacing: 0.14em;">
+              Book Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom bar -->
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2025 Serenity Head Spa. All rights reserved.</p>
+        <nav class="footer__legal" aria-label="Legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
